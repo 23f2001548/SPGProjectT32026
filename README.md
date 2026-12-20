@@ -15,8 +15,8 @@ The project studies the transition from salaried work to entrepreneurship throug
 ```
 .
 ├── GP1 Deliverable 1/
-│   ├── Team_Contract_TEAM-043.pptx
-│   └── Deliverable 1 Self Assessment/      # Individual self-assessment decks
+│   ├── Team_Contract_TEAM-043.pptx / .pdf
+│   └── Deliverable 1 Self Assessment/      # Individual self-assessment decks (.pptx / .pdf)
 ├── GP1 Deliverable 2/
 │   └── Team_43_SPG_GP1_Sep_2026.pdf        # Milestone 1 pitch deck
 └── GP2 Deliverable/
@@ -35,4 +35,4 @@ The project studies the transition from salaried work to entrepreneurship throug
 
 ## Notes
 
-This repository holds course submission documents only (PDF and PowerPoint). There is no code to build or run.
+This repository holds course submission documents only. Each PowerPoint file has a PDF copy next to it so it can be previewed directly on GitHub without downloading. There is no code to build or run.
